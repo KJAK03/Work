@@ -1,0 +1,218 @@
+:root {
+  --primary: #ff8a3d;
+  --primary-2: #ff6a00;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --white: #ffffff;
+  --radius: 20px;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* จัดกลางแนวนอน */
+  text-align: center; /* ข้อความให้อยู่กึ่งกลาง */
+  margin-bottom: 20px; /* เว้นช่องว่างกับฟอร์ม */
+}
+
+.card-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f9fafb;
+  color: var(--text);
+}
+
+.shell {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  min-height: 100vh;
+  padding: 40px;
+  align-items: center;
+}
+
+/* LEFT */
+.hero {
+  background: linear-gradient(135deg, #ff7a18, #ff5200);
+  border-radius: 20px;
+  padding: 40px; /* ลด padding */
+  max-width: 700px; /* จำกัดความกว้าง */
+  min-height: 562px; /* จำกัดความสูง */
+  color: white;
+}
+
+.hero h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+.hero p {
+  font-size: 16px;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+.underline {
+  border-bottom: 4px solid white;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.avatars {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  gap: 20px;
+}
+.avatar {
+  width: 100px;
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+/* RIGHT */
+.card {
+  background: var(--white);
+  padding: 32px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.logo {
+  width: 40px;
+  height: 40px;
+  background: var(--primary-2);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: 800;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.subtitle {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.field {
+  margin-bottom: 16px;
+}
+.label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  display: block;
+}
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+.passwrap {
+  position: relative;
+}
+.toggle-pass {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.link {
+  color: var(--primary-2);
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-2));
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.divider {
+  text-align: center;
+  color: var(--muted);
+  margin: 16px 0;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+}
+.sbtn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+  background: white;
+}
+
+.muted {
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .avatars {
+    display: none;
+  }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>E Spurt – Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <!-- LEFT / HERO -->
+      <section class="hero">
+        <span class="badge">New dashboard v2.0</span>
+        <h1>
+          Simplify <span class="underline">management</span><br />with our
+          dashboard.
+        </h1>
+        <p>
+          Simplify your e-commerce management with our user-friendly admin
+          dashboard.
+        </p>
+      </section>
+
+      <!-- RIGHT / LOGIN -->
+      <section class="card">
+        <div class="card-header">
+          <div class="brand">
+            <div class="logo">E↗</div>
+            <strong>E Spurt</strong>
+          </div>
+
+          <h2 class="title">Welcome Back</h2>
+          <div class="subtitle">Please login to your account</div>
+        </div>
+
+        <form id="loginForm">
+          <div class="field">
+            <label class="label" for="email">Email address</label>
+            <input
+              class="input"
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Your Email"
+              required
+            />
+          </div>
+          <div class="field passwrap">
+            <label class="label" for="password">Password</label>
+            <input
+              class="input"
+              id="password"
+              name="password"
+              type="password"
+              placeholder="••••••••"
+              required
+            />
+            <button
+              class="toggle-pass"
+              type="button"
+              aria-label="Show password"
+            >
+              👁
+            </button>
+          </div>
+
+          <div class="row">
+            <label><input type="checkbox" /> Remember me</label>
+            <a class="link" href="#">Forgot password?</a>
+          </div>
+
+          <button class="btn" type="submit">Login</button>
+
+          <div class="divider">Or Login with</div>
+
+          <div class="socials">
+            <button type="button" class="sbtn">Google</button>
+            <button type="button" class="sbtn">Facebook</button>
+          </div>
+
+          <p class="muted">
+            Don’t have an account? <a class="link" href="#">Signup</a>
+          </p>
+        </form>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
